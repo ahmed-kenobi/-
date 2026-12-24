@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>securey | سكيوري</title>
+<script>(function(){var v;try{v=localStorage.getItem("securey_theme")}catch(e){}document.documentElement.dataset.theme=v||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="buy" data-title="buy_title">
+<header class="bar" id="top"></header>
+<main class="wrap">
+
+<section class="block" style="max-width:600px;margin-inline:auto">
+  <h1 data-i18n="buy_title"></h1><p data-i18n="demo_prices" class="muted"></p>
+  <form class="sheet" id="f" style="margin-top:18px">
+    <label data-i18n="service" for=service></label><select id="service"></select><p class="muted" id="desc"></p>
+    <div><label data-i18n="invoice_company" for=company></label><input id="company" required></div><div><label data-i18n="invoice_email" for=bill></label><input id="bill" type="email" dir="ltr" required></div>
+    <p style="margin-block:16px"><b id="total" aria-live="polite"></b></p>
+    <label class="check"><input type="checkbox" id="terms" required><span data-i18n="terms"></span></label>
+    <p style="margin-top:14px"><button data-i18n="confirm_order" class="btn" id="pay"></button></p>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer><div class="wrap"><p><bdi>securey | سكيوري</bdi></p><p data-i18n="footer"></p></div></footer>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/buy.js"></script>
+<script src="assets/js/ai.js"></script>
+</body>
+</html>

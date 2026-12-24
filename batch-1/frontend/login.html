@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>securey | سكيوري</title>
+<script>(function(){var v;try{v=localStorage.getItem("securey_theme")}catch(e){}document.documentElement.dataset.theme=v||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="login" data-title="nav_login">
+<header class="bar" id="top"></header>
+<main class="wrap">
+
+<section class="block" style="max-width:460px;margin-inline:auto"><form class="sheet" id="f">
+  <h2 id="title"></h2>
+  <div id="nameBox" hidden><label data-i18n="name" for=name></label><input id="name" autocomplete="organization"></div>
+  <div><label data-i18n="email" for=email></label><input id="email" type="email" dir="ltr" required autocomplete="username"></div><div><label data-i18n="password" for=password></label><input id="password" type="password" dir="ltr" required minlength="8" autocomplete="current-password"></div>
+  <p class="row" style="margin-top:18px"><button class="btn" id="go"></button><button type="button" class="btn line" id="swap"></button></p>
+  <p class="msg" id="msg" role="alert"></p>
+  <p data-i18n="login_hint" class="small muted" id="hint" hidden></p>
+</form></section>
+</main>
+
+<footer><div class="wrap"><p><bdi>securey | سكيوري</bdi></p><p data-i18n="footer"></p></div></footer>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/login.js"></script>
+</body>
+</html>

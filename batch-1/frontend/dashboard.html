@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>securey | سكيوري</title>
+<script>(function(){var v;try{v=localStorage.getItem("securey_theme")}catch(e){}document.documentElement.dataset.theme=v||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="dash" data-title="nav_dash">
+<header class="bar" id="top"></header>
+<main class="wrap">
+
+<section class="block">
+  <div class="row between"><h1 data-i18n="nav_dash"></h1><button data-i18n="new_request" class="btn" id="new" type="button"></button></div>
+  <p class="msg" id="msg" role="status"></p>
+  <form class="sheet" id="f" hidden style="margin-block:18px">
+    <h2 data-i18n="new_request"></h2>
+    <div class="grid2">
+      <div><label data-i18n="invoice_company" for=company></label><input id="company" required></div>
+      <div><label data-i18n="target" for=url></label><input id="url" dir="ltr" required></div>
+      <div><label data-i18n="service" for=svc></label><select id="svc"></select></div>
+      <div><label data-i18n="window" for=window></label><input id="window" required></div>
+      <div><label data-i18n="scope" for=scope></label><textarea id="scope" rows="3" required></textarea></div>
+      <div><label data-i18n="excluded" for=excluded></label><textarea id="excluded" rows="3"></textarea></div>
+    </div>
+    <label class="check"><input type="checkbox" id="authorized" required><span data-i18n="authorize"></span></label>
+    <p class="row" style="margin-top:14px"><button data-i18n="send_review" class="btn" id="send"></button><button data-i18n="cancel" type="button" class="btn line" id="cancel"></button></p>
+  </form>
+  <div class="grid3" id="stats" style="margin-block:18px"></div>
+  <div id="list"></div>
+</section>
+</main>
+
+<footer><div class="wrap"><p><bdi>securey | سكيوري</bdi></p><p data-i18n="footer"></p></div></footer>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/dashboard.js"></script>
+</body>
+</html>

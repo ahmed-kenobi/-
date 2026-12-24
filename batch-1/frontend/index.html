@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>securey | سكيوري</title>
+<script>(function(){var v;try{v=localStorage.getItem("securey_theme")}catch(e){}document.documentElement.dataset.theme=v||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="home" data-title="nav_home">
+<header class="bar" id="top"></header>
+<main class="wrap">
+
+<div class="hero" id="about">
+  <div>
+    <h1 data-i18n="hero_title"></h1>
+    <p data-i18n="hero_text"></p>
+    <h3 data-i18n="who_title"></h3>
+    <ul class="who"><li data-i18n="who_dev"></li><li data-i18n="who_biz"></li></ul>
+    <div class="row"><a data-i18n="cta_dev" class="btn" href="#developers"></a><a data-i18n="cta_biz" class="btn line" href="#startups"></a></div>
+  </div>
+  <div class="lens" id="lens" data-v="def">
+    <div class="lens-tabs"><button data-i18n="lens_def" type="button" data-v="def"></button><button data-i18n="lens_att" type="button" data-v="att"></button></div>
+    <div class="browser"><div class="url">https://your-project.example</div><div class="parts" id="parts"></div></div>
+    <p class="say" id="say" aria-live="polite"></p>
+  </div>
+</div>
+<p class="msg" id="msg" role="status"></p>
+<section class="zone dev" id="developers"><h2 data-i18n="nav_dev"></h2><p data-i18n="dev_intro"></p><div class="cards" id="cards_dev"></div><p data-i18n="demo_prices" class="small muted" style="margin-top:14px"></p></section>
+<section class="zone biz" id="startups"><h2 data-i18n="nav_biz"></h2><p data-i18n="biz_intro"></p><div class="cards" id="cards_biz"></div></section>
+<section class="block" id="how"><h2 data-i18n="how_title"></h2><ol class="steps"><li><h3 data-i18n="s1"></h3><p data-i18n="s1d" class=muted></p></li><li><h3 data-i18n="s2"></h3><p data-i18n="s2d" class=muted></p></li><li><h3 data-i18n="s3"></h3><p data-i18n="s3d" class=muted></p></li><li><h3 data-i18n="s4"></h3><p data-i18n="s4d" class=muted></p></li><li><h3 data-i18n="s5"></h3><p data-i18n="s5d" class=muted></p></li><li><h3 data-i18n="s6"></h3><p data-i18n="s6d" class=muted></p></li></ol></section>
+<section class="gate"><h2 data-i18n="gate_t"></h2><p data-i18n="gate_d"></p></section>
+</main>
+<dialog class="quote" id="quote" aria-labelledby="qtitle">
+  <form id="qform"><h2 data-i18n="q_title" id="qtitle"></h2><p><b id="qservice"></b></p>
+    <div><label data-i18n="q_company" for=qcompany></label><input id="qcompany" required></div><div><label data-i18n="email" for=qemail></label><input id="qemail" type="email" dir="ltr" required></div>
+    <label data-i18n="q_details" for=qdetails></label><textarea id="qdetails" rows="3"></textarea>
+    <p class="msg" id="qmsg" role="alert"></p>
+    <p class="row" style="margin-top:14px"><button data-i18n="q_send" class="btn"></button><button data-i18n="cancel" type="button" class="btn line" id="qclose"></button></p>
+  </form>
+</dialog>
+<footer><div class="wrap"><p><bdi>securey | سكيوري</bdi></p><p data-i18n="footer"></p></div></footer>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/home.js"></script>
+<script src="assets/js/ai.js"></script>
+</body>
+</html>
